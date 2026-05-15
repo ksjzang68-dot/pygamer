@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(cd \"c:\\\\Users\\\\ksjza\\\\Documents\\\\MY_PROJECT\\\\싱크노드\"; Get-ChildItem -Name | Where-Object { $_ -match \"venv|env|\\\\.venv\" })",
+      "PowerShell(& \"C:\\\\Users\\\\ksjza\\\\Documents\\\\MY_PROJECT\\\\��ũ���\\\\venv\\\\Scripts\\\\python.exe\" --version)",
+      "PowerShell(& \"C:\\\\Users\\\\ksjza\\\\Documents\\\\MY_PROJECT\\\\��ũ���\\\\venv\\\\Scripts\\\\python.exe\" -c \"import pygame; print\\(pygame.__version__\\)\" 2>&1)",
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\ksjza\\\\Documents\\\\MY_PROJECT\\\\싱크노드\\\\venv\\\\Lib\\\\site-packages\" | Where-Object { $_.Name -match \"pygame\" })",
+      "PowerShell(py -0)",
+      "PowerShell(& \"C:\\\\Users\\\\ksjza\\\\Documents\\\\MY_PROJECT\\\\��ũ���\\\\venv\\\\Scripts\\\\python.exe\" -m pip install pygame-ce --force-reinstall 2>&1)",
+      "PowerShell(& \"C:\\\\Users\\\\ksjza\\\\Documents\\\\MY_PROJECT\\\\��ũ���\\\\venv\\\\Scripts\\\\python.exe\" -c \"import pygame; print\\('pygame OK:', pygame.__version__\\)\")",
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\ksjza\\\\Documents\\\\MY_PROJECT\\\\싱크노드\\\\dist\\\\SyncNode\" | Select-Object Name; Write-Output \"---\"; \"{0:N0} MB\" -f \\(\\(Get-ChildItem \"C:\\\\Users\\\\ksjza\\\\Documents\\\\MY_PROJECT\\\\싱크노드\\\\dist\\\\SyncNode\" -Recurse | Measure-Object Length -Sum\\).Sum / 1MB\\))",
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\ksjza\\\\Documents\\\\MY_PROJECT\\\\싱크노드\\\\dist\\\\SyncNode\" | Format-Table Name -AutoSize; $size = \\(Get-ChildItem \"C:\\\\Users\\\\ksjza\\\\Documents\\\\MY_PROJECT\\\\싱크노드\\\\dist\\\\SyncNode\" -Recurse -File | Measure-Object Length -Sum\\).Sum; Write-Output \\(\"총 용량: {0:N0} MB\" -f \\($size / 1MB\\)\\))",
+      "Bash(dir \"c:\\\\Users\\\\ksjza\\\\Documents\\\\MY_PROJECT\\\\싱크노드\" /B)",
+      "Bash(venv\\\\Scripts\\\\python.exe -m pip list --format=columns)"
+    ]
+  }
+}
